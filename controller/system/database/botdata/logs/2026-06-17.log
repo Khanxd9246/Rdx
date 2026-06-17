@@ -1,0 +1,4 @@
+[09:50:48 PM || 17/06/2026] [INFO] [BOT] Login method: APPSTATE (appstate.json)
+[09:50:48 PM || 17/06/2026] [ERROR] [APPSTATE] Cannot read appstate.json: /workspaces/Rdx/RDX-MEGA-BOT-main/bot_connect/appstate.json: Unexpected end of JSON input
+[09:50:48 PM || 17/06/2026] [SUCCESS] [WEB_PANEL] Control Panel running on port 5000
+[09:50:48 PM || 17/06/2026] [SUCCESS] [WEB_PANEL] Local:   http://localhost:5000
